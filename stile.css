@@ -1,0 +1,111 @@
+/* Общие стили */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fdf6ec;
+  color: #333;
+}
+
+/* Шапка */
+header {
+  background-color: #8b0000;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+
+header .logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.hero {
+  background-color: white;
+  color: grey;
+  text-align: center;
+  padding: 10px;
+  
+}
+.hero-img {
+  max-width: 900px;
+  width: 100%;
+  border-radius: 10px;
+  
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+/* Меню */
+.menu {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.menu-grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.dish {
+  background: white;
+  border-radius: 10px;
+  
+  width: 250px;
+  padding: 15px;
+}
+
+.dish img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.dish h3 {
+  margin: 10px 0;
+  color: #8b0000;
+}
+.dish:hover {
+  transform: scale(1.05);
+}
+
+/* О нас */
+.about {
+  background-color: #fff3e0;
+  padding: 50px ;
+  text-align: center;
+}
+
+/* Контакты */
+.contacts {
+  padding: 50px;
+  text-align: center;
+}
+
+/* Подвал */
+footer {
+  background-color: #8b0000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
